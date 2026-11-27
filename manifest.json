@@ -5,7 +5,7 @@
 "manifest_version" : 3,
 "action" : {
     "default_popup" : "popup.html",
-    "default_icon" : { "16" : "OG_logo.png" }
+    "default_icon" : { "16" : "icons/OG_logo.png" }
     }
 
 }
