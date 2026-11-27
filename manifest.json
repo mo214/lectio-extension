@@ -1,11 +1,12 @@
 {
-"name": "lectio-extension",
-"description" : "A browser extension for Lectio",
-"version" : "1.0",
-"manifest_version" : 3,
-"action" : {
-    "default_popup" : "popup.html",
-    "default_icon" : { "16" : "icons/OG_logo.png" }
+  "name": "lectio-extension",
+  "description": "A browser extension for Lectio",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/OG_logo.png"
     }
-
+  }
 }
