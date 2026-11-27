@@ -5,7 +5,7 @@
 "manifest_version" : 3,
 "action" : {
     "default_popup" : "popup.html",
-    "default_icon" : { "hello_extension" : "icon.png" }
+    "default_icon" : { "16" : "icon.png" }
     }
 
 }
